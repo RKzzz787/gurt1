@@ -1,0 +1,18 @@
+{
+  "guild_settings": {
+    "1394477915395194960": {
+      "contribution_channel": 1403624640399544530,
+      "contribution_webhook": "https://discord.com/api/webhooks/1410072284655517797/iZstd_UIznCMhtTr-k8SRrnDR4rjjT8knwVUx9XHGcvOtv19l7rvtsGnqyL6uaPPahbD",
+      "last_message_time": "2025-08-26T20:23:26.295626",
+      "inactive_time": 15,
+      "enabled": true,
+      "ping_channel": 1400205165331480728
+    }
+  },
+  "auto_react_users": {
+    "1394477915395194960": {
+      "974297735559806986": "<:femboi:1408158541281366207>",
+      "1241014102529146972": "🐒"
+    }
+  }
+}
